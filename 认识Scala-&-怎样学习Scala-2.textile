@@ -1,0 +1,25 @@
+第一章: 认识Scala & 怎样学习Scala
+
+	柯里化
+		catchBird.curried(new Cat()).andThen(eat)(new Bird())		//new Bird()为第二参数
+		
+	
+	面向对象编程
+		面向对象关注的是系统中的“名词”
+		而函数式编程关注的是系统中的“动词”
+
+		1.+(2)			// 每一个值都是对象，每一个操作都是方法调用
+		new C().b()		// 在组合对象的时候比其他语言更加灵活好用
+		
+	scalable
+		递归过程不要返回值
+		
+	选择scala的理由
+		与java集成
+			1.scala的源代码也是编译成class文件
+			2.运行时的性能和java程序差不多
+			3.可以调用java的方法、访问java的域、继承java的类以及实现java的接口
+			4.java也可以调用scala的代码
+		
+		静态类型语言,在编译时就检查类型的语言,python动态类型语言
+                           

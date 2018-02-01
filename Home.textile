@@ -1,6 +1,0 @@
-Welcome to the Scala_learn wiki!
-nihao
-woshi 
-
-**this is a  test **
-                           
